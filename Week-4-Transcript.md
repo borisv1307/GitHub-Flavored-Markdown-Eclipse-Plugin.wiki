@@ -1,11 +1,11 @@
 ### **Beginning of Class Updates**
 
 **Important Notes to remember**
--Boris Tore his ACL
--proceed with commonmark markdown rendering and switch to flexmark if we run into problems
--if anyone is doing something they need to create a pull request to show when you are doing something. also update project board
-- commit small things often so that work done is not lost
--where are we on getting our plugin view to have 2 windows open with file and rendered version of file? When you open up a .md file and select our editor (we have one) it opens another editor tab and then launches another tab that is the internal browser which renders an html file. Kristopher coded something that does this and will commit/push it after separating into multiple small chunks on different branches.
+*Boris Tore his ACL
+*proceed with commonmark markdown rendering and switch to flexmark if we run into problems
+*if anyone is doing something they need to create a pull request to show when you are doing something. also update project board
+*commit small things often so that work done is not lost
+*where are we on getting our plugin view to have 2 windows open with file and rendered version of file? When you open up a .md file and select our editor (we have one) it opens another editor tab and then launches another tab that is the internal browser which renders an html file. Kristopher coded something that does this and will commit/push it after separating into multiple small chunks on different branches.
 
 **Boris:** Integrated Sonar into Github to check for code smells, design flaws, etc. When you commit to a pull request you will receive two checks from Travis and Sonar. Need to start updating the project board more and move completed items to done. Don't accept your own pull requests. 
 
