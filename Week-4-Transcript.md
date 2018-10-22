@@ -18,3 +18,5 @@
 **Jiafeng:** worked with Neil on commonmark and flexmark. wrote tests for commonmark but still needs to push them. Need to figure out which tests are done and which tests need to be done.
 
 **Neil:** Jiafeng and Neil looked up several different projects for rendering. Found Commonmark due to liscense and completeness. works with Maven and ran a few tests for it. Looked at the differences between GFM and commonmark. theres 4 extensions that github uses that are not in commonmark but are in flexmark (a fork of commonmark) flexmark is used by JetBrains. Need to decide if we should switch to flexmark or wait until tests are done with commonmark then try the ones we need in flexmark. 
+
+[[images/SE691-render-test-cases-10_16_18.jpg]]
