@@ -1,9 +1,9 @@
-** Overview of all app functions:**
+### **Overview of all app functions:**
 
 ***
 
 
-** User Interactions**
+### User Interactions:
 * Ctrl + space to add syntax to strings on editor
 * Click button to render .md or .txt file in 2nd window with html
 * Upon save the plugin will adjust any incorrect table formatting that is detected to the correct form. (what types of incorrect table format is detected? Evaluate edge cases.)
@@ -11,7 +11,7 @@
 * Plugin installation (marketplace?)
 * Plugin removal (marketplace?)
 
-** Edge Cases to test:**
+### Edge Cases to test:
 * User attempts to add extra unnecessary syntax to string (prevent?)
 * User install plugin incorrectly? Can it be installed in some way other than automated through marketplace?
 * How does our renderer handle weird combinations of syntax?
