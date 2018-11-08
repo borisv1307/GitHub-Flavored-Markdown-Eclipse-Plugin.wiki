@@ -1,8 +1,8 @@
 # Building and Installation
 
-This requires eclipse's PDE build.
-
 ## Building for deployment (WIP)
+
+This requires eclipse's PDE build.
 
 1. Assuming a new workspace in Eclipse, click on File > Import > Git > Projects from Git and on the next screen, Clone URI. Paste in the git URI to the repo which may be found on the repository's page.
 [[images/building-install/1.png]]
