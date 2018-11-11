@@ -1,17 +1,17 @@
+### Week 6 Transcript:
+Started class discussing that Neil got the plugin to work but we arent able to debug it. Boris suggested waiting until each release to resolve this issue manually. 
+
 > * ### Jiafeng:
-Created Test cases for commonmark
+
 > * ### Neil:
-Created Test cases for commonmark and Strikethrough
+Wants to see what Kristopher did last class and over week and then will make it buildable.
 > * ### Andrew:
-Created add syntax to string functions for headers 4-6 and created + organized issues for testing commonmark
+
 > * ### Kristopher:
-Attempted to get plugin working and ran into a lot of issues. Tried t figure out how maven works and which build tools eclipse is using. overall no success.
+Store html in the same location as the markdown file.
 
 > * ### Plan Moving Forward:
-Split into multiple groups and figure out how to get plugin to install and work in eclipse.
-## Group 1: Kristopher and Boris
-Attempt to get plugin to install the winterstein way
-## Group 2: Neil and Jiafeng
-Attempt to get plugin to install another way
-## Group 3: Andrew
-Create complicated test cases for commonmark vs GFM
+
+## Group 1: 
+## Group 2: 
+## Group 3: 
