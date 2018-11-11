@@ -9,13 +9,15 @@ Attempted to get plugin working and ran into a lot of issues. Tried t figure out
 
 > * ### Plan Moving Forward:
 Split into multiple groups and figure out how to get plugin to install and work in eclipse.
-## Group 1: 
+## Group 1: Kristopher and Boris
+Attempt to get plugin to install the winterstein way
+## Group 2: Neil and Jiafeng
+Attempt to get plugin to install another way
+## Group 3: Andrew
+Create complicated test cases for commonmark vs GFM
 
-## Group 2: 
 
-## Group 3: 
-
-### **Overview of all app functions:**
+### **Overview of all app functions:** (Put together by Andrew to help create complicated edge cases for commonmark and future testing of application)
 
 ***
 
