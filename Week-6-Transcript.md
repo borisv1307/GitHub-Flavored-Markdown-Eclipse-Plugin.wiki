@@ -8,7 +8,7 @@ Wants to see what Kristopher did last class and over week and then will make it 
 > * ### Andrew:
 
 > * ### Kristopher:
-Store html in the same location as the markdown file.
+Got the plugin to work and showed everyone at the start of class. Boris said to store html in the same location as the markdown file. Need to get it to update when saving. Cannot open html rendered version of the page automatically side by side. Just have user drag it themselves. 
 
 > * ### Plan Moving Forward:
 
