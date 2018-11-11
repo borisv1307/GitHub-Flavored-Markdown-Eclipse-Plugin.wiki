@@ -5,7 +5,7 @@ This project aims to deliver a plugin for the Eclipse environment capable of all
 Please refer to the sidebar for more information, instructions, or guides.
 
 ## Misc.
-**Class Transcripts:**
+**Stand up meeting transcripts:**
 
 * [Week 2 - 10/2/18](https://github.com/borisv13/GitHub-Flavored-Markdown-Eclipse-Plugin/wiki/Week-2-Transcript)
 * [Week 3 - 10/9/18](https://github.com/borisv13/GitHub-Flavored-Markdown-Eclipse-Plugin/wiki/Week-3-Transcript)
