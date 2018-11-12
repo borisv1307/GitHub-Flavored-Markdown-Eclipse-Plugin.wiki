@@ -16,5 +16,6 @@ Look into getting ctrl + space to woork the Winterstein way
 ## Jiafeng:
 Look into getting ctrl + space to work any way possible 
 ## Neil:
-
-## Kristopher: 
+Injecting CSS and maybe refactoring the test cases
+## Kristopher:
+work on updating without saving and the focus. The work done to add the html should also be extracted into a separate class at some point.
