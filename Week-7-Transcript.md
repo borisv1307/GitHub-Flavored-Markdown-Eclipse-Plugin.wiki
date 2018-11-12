@@ -13,7 +13,10 @@ reviewed winterstein code and determined they use content assist to have ctrl sp
 > * ### Kristopher:
 
 
-> * ### Plan Moving Forward:
+### _Plan Moving Forward:_
+
+***
+
 ## Andrew: 
 create posts on popular forums to help resolve the issue we are getting with SWT thread exception
 ## Jiafeng:
