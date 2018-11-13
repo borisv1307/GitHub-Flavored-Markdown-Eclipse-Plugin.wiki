@@ -13,3 +13,4 @@ Please refer to the sidebar for more information, instructions, or guides.
 * [Week 5 - 10/23/18](https://github.com/borisv13/GitHub-Flavored-Markdown-Eclipse-Plugin/wiki/Week-5-Transcript)
 * [Week 6 - 10/30/18](https://github.com/borisv13/GitHub-Flavored-Markdown-Eclipse-Plugin/wiki/Week-6-Transcript)
 * [Week 7 - 11/05/18](https://github.com/borisv13/GitHub-Flavored-Markdown-Eclipse-Plugin/wiki/Week-7-Transcript)
+* [Week 8 - 11/13/18](https://github.com/borisv13/GitHub-Flavored-Markdown-Eclipse-Plugin/wiki/Week-8-Transcript)
