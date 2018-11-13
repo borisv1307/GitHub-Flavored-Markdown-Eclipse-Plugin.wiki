@@ -7,3 +7,6 @@
     * [Week 3](Week-3-Transcript)
     * [Week 4](Week-4-Transcript)
     * [Week 5](Week-5-Transcript)
+    * [Week 6](Week-6-Transcript)
+    * [Week 7](Week-7-Transcript)
+    * [Week 8](Week-8-Transcript)
