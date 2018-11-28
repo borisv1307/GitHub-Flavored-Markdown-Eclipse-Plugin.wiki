@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Building and Installation](Building#building-and-installation)
+* Building and Installation
     * [Building for deployment (WIP)](Building#building-for-deployment-wip)
     * [Installation](Installing#Installation)
     * [Debugging the install](Debugging.builds)
