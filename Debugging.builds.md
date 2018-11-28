@@ -28,4 +28,11 @@ bin.includes = plugin.xml,\
 ```
 * Eclipse will probably not see the changes you made to the file on the filesystem. Check the correct properties within build.properties using the package explorer.
 
+Check if the submodules are cloned.
+```
+git submodule init
+git submodule update
+git pull --recurse-submodules
+```
+
 When all of these are fine, last effort is to unzip the jar exported, unzip the jar within plugins/ and make sure that the classes are actually built. And I have never had to do anything else except note that nothing built...I just force build again and it was included. I blame Eclipse.
