@@ -28,7 +28,7 @@ bin.includes = plugin.xml,\
 ```
 * Eclipse will probably not see the changes you made to the file on the filesystem. Check the correct properties within build.properties using the package explorer.
 
-Check if the submodules are cloned.
+If markdownEditor class fails to load due to an exception regarding BufferedReaderWrapper, it's probably because it can't find the github_markdown_css files. Check if the submodules are cloned and rebuild the jar.
 ```
 git submodule init
 git submodule update
