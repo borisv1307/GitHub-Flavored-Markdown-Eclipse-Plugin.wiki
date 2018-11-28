@@ -6,7 +6,7 @@ This requires eclipse's PDE build.
 
 1. Assuming a new workspace in Eclipse, click on File > Import > Git > Projects from Git and on the next screen, Clone URI. Paste in the git URI to the repo which may be found on the repository's page.
 [[images/building-install/1.png]]
-2. After the application fetches the repository's information, select the target directory for the project and select `buildable-jar` as the working branch. Click on next > Finish.
+2. After the application fetches the repository's information, select the target directory for the project and select `buildable-jar` as the working branch. Check the option to clone submodules. Click on next > Finish.
 [[images/building-install/2.png]]
 3. Right click on the project in the package explorer and click on Maven > Update project. Check `Force update of snapshots/releases` and click on OK.
 [[images/building-install/3.png]]
