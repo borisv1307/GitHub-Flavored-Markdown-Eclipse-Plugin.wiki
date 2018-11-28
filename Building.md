@@ -1,6 +1,4 @@
-# Building and Installation
-
-## Building for deployment (WIP)
+# Building for deployment (WIP)
 
 This requires eclipse's PDE build.
 
