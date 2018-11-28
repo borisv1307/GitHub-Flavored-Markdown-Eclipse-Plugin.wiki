@@ -1,7 +1,9 @@
 ## Installation
 
+Pre-requisites: [Compiling](Building#building-for-deployment-wip) or downloading a [release](https://github.com/borisv13/GitHub-Flavored-Markdown-Eclipse-Plugin/releases).
+
 1. Click on Help > Install new software
-2. Click on Add > Archive and browse to the directory of the .jar which was just compiled
+2. Click on Add > Archive and browse to the directory where the jar was compiled or downloaded to.
 3. Check the feature which corresponds to what the plugin feature was named during the build. In this case, `GFM_Eclipse` and click Next.
 [[images/building-install/9.png]]
 [[images/building-install/10.png]]
