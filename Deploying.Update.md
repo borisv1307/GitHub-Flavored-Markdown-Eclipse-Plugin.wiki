@@ -1,4 +1,4 @@
-# Deploying and Update Site
+# Deploying an Update Site
 
 One the update site project has been built, we need to deploy it.
 
