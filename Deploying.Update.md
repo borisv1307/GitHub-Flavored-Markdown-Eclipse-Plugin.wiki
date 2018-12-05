@@ -22,7 +22,7 @@ Requirements: Linux server, nginx (apache config welcome to be contributed), ssl
 $ unzip GFM* -d gfm-update
 $ chmod -R 765 gfm-update
 ```
-- Add a new nginx config as root. Change location of conf appropriately
+- (SSL) Add a new nginx config as root. Change location of conf appropriately
 ```
 # cat << EOF > /etc/nginx/conf/gfm-update-site.conf
 server {
@@ -47,6 +47,22 @@ server {
         ssl_prefer_server_ciphers on;       
         ssl_ciphers "EECDH+AESGCM:EDH+AESGCM:AES256+EECDH:AES256+EDH";
         ssl_dhparam /etc/ssl/certs/dhparam.pem;                       
+
+        access_log /var/log/nginx/gfm.success.log;
+        error_log /var/log/nginx/gfm.error.log;   
+}
+EOF
+```
+- (NON-SSL) Add a new nginx config as root. Change location of conf appropriately
+```
+# cat << EOF > /etc/nginx/conf/gfm-update-site.conf
+server {
+        listen 80;
+        server_tokens        off;
+        server_name subdomain.domain.com;
+
+        root /home/gfm/gfm-update;        
+        index index.html;  
 
         access_log /var/log/nginx/gfm.success.log;
         error_log /var/log/nginx/gfm.error.log;   
