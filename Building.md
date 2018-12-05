@@ -35,3 +35,6 @@ This requires eclipse's PDE build.
 [[images/building-install/6.png]]
 [[images/building-install/7.png]]
 [[images/building-install/8.png]]
+
+
+If you plan on deploying, follow the [Update.Site] instructions next.
