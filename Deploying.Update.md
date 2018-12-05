@@ -1,6 +1,6 @@
 # Deploying an Update Site
 
-One the update site project has been built, we need to deploy it.
+Once the update site project has been built, we need to deploy it.
 
 Requirements: Linux server, nginx (apache config welcome to be contributed), ssl cert (if needed)
 
