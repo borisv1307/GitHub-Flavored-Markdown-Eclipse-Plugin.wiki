@@ -77,3 +77,5 @@ EOF
 ```
 # systemctl restart nginx
 ```
+
+Point eclipse to the domain that you just configured.
