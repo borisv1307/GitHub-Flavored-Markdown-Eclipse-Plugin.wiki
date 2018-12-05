@@ -5,13 +5,13 @@ This requires eclipse's PDE build.
 1. Assuming a new workspace in Eclipse, click on File > Import > Git > Projects from Git and on the next screen, Clone URI. Paste in the git URI to the repo which may be found on the repository's page.
 [[images/building-install/1.png]]
 1. After the application fetches the repository's information, select the target directory for the project, select `master` as the working branch, and check the option to clone submodules. Click on next > Finish.
-1. Edit pom.xml and remove the following exclude configuration. It was only added to please TravisCI
+1. Edit pom.xml and remove the following exclude configuration, and save the changes. It was only added to please TravisCI
 ```
-                                       <excludes>      
-                                               <exclude>githubflavoredmarkdowneclipseplugin/*.java</exclude>   
-                                               <exclude>markdown_syntax_suggestion_window/*.java</exclude>     
-                                               <exclude>preferences/*.java</exclude>   
-                                       </excludes>
+    <excludes>
+            <exclude>githubflavoredmarkdowneclipseplugin/*.java</exclude>
+            <exclude>markdown_syntax_suggestion_window/*.java</exclude>
+            <exclude>preferences/*.java</exclude>
+    </excludes>
 ```
 1. Right click on the project in the package explorer and click on Maven > Update project. Check `Force update of snapshots/releases` and click on OK.
 [[images/building-install/3.png]]
