@@ -1,6 +1,6 @@
 * [Home](Home)
 * Building and Installation
-    * [Building for deployment (WIP)](Building#building-for-deployment-wip)
+    * [Building for deployment (WIP)](Building#building-for-deployment)
         * [Deploying update site](Deploying.Update#deploying-an-update-site)
     * [Installation](Installing#Installation)
     * [Debugging the install](Debugging.builds)
