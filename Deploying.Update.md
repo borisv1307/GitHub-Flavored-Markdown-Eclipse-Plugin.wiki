@@ -19,7 +19,7 @@ Requirements: Linux server, nginx (apache config welcome to be contributed), ssl
 - Unpack the update site created by eclipse and change permissions
 ```
 $ unzip GFM* -d gfm-update
-# chown -R gfm:www-data gfm-update
+$ chown -R gfm:www-data gfm-update
 $ chmod -R 775 gfm-update
 ```
 - (SSL) Add a new nginx config as root. Change location of conf appropriately
