@@ -4,6 +4,10 @@ This project aims to deliver a plugin for the Eclipse environment capable of all
 
 Please refer to the sidebar for more information, instructions, or guides.
 
+## Tutorial Video
+The short video below is intended to be a quick guide to using all of the plugins important features:
+[Tutorial](https://www.youtube.com/watch?v=CPVQC2jDrkc&feature=youtu.be)
+
 ## Misc.
 **Stand up meeting transcripts:**
 
