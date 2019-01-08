@@ -1,6 +1,6 @@
 * [Home](Home)
     * Introduction
-    * Tutorial
+    * Tutorial Video
 * Building and Installation
     * [Building for deployment](Building#building-for-deployment)
         * [Deploying update site](Deploying.Update#deploying-an-update-site)
