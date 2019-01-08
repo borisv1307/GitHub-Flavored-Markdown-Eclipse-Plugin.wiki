@@ -1,6 +1,6 @@
 * [Home](Home)
     * Introduction
-    * Tutorial Video
+    * [Tutorial Video](https://www.youtube.com/watch?v=CPVQC2jDrkc&feature=youtu.be)
     * Misc
 * Building and Installation
     * [Building for deployment](Building#building-for-deployment)
